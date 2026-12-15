@@ -1,32 +1,34 @@
-// var n = 83
+//Switch Case
 
-// switch (n % 2 == 0)
-// {
-//     case true:
-//         console.log("Even")
-//         break
+var n = 83
 
-//     case false:
-//         console.log("Odd")
-//         break
-// }
+ switch (n % 2 == 0)
+ {
+     case true:
+         console.log("Even")
+         break
+
+     case false:
+         console.log("Odd")
+         break
+ }
 
 
-// var n = -45
+ var n = -45
 
-// switch (true)
-// {
-//     case n < 0:
-//         console.log("-ve")
-//         break
+ switch (true)
+ {
+     case n < 0:
+         console.log("-ve")
+         break
 
-//     case n > 0:
-//         console.log("+ve")
-//         break
+     case n > 0:
+         console.log("+ve")
+         break
 
-//     default:
-//         console.log("0")
-// }
+     default:
+         console.log("0")
+ }
 
 
 var n = 1
