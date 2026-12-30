@@ -123,7 +123,7 @@ do
 while(count <= end)
 
 
-//box
+//dialogue box
 
 prompt()
 
